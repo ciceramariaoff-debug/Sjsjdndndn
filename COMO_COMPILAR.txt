@@ -1,0 +1,4 @@
+1. Crie um repositório no GitHub e suba TODOS os arquivos desta pasta (inclusive a pasta oculta .github).
+2. Abra a aba Actions > "Build APK" > Run workflow (ou ele roda sozinho ao subir).
+3. Quando ficar verde, abra a execução e baixe "WebViewCursor-apk" em Artifacts.
+4. Dentro do zip baixado está o app-debug.apk. Instale no celular/tablet.
